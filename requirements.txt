@@ -1,0 +1,2 @@
+# Linux managed WSGI host only. Resolve and lock before release.
+gunicorn>=23
